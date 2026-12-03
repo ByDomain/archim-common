@@ -1,0 +1,30 @@
+{
+  "name": "archim/common",
+  "description": "Shared kernel of ArchIM: generic, stateless value types and Ecotone modelling helpers",
+  "type": "library",
+  "homepage": "https://github.com/ByDomain/ArchIM",
+  "support": {
+    "issues": "https://github.com/ByDomain/ArchIM/issues",
+    "source": "https://github.com/ByDomain/ArchIM",
+    "docs": "https://github.com/ByDomain/ArchIM/tree/master/docs"
+  },
+  "require": {
+    "php": "^8.5",
+    "ext-bcmath": "*",
+    "beberlei/assert": "^3.3.2",
+    "ecotone/ecotone": "^1.328.3"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^13.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "ArchIM\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "ArchIM\\": "tests/"
+    }
+  }
+}
